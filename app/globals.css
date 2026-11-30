@@ -4,8 +4,8 @@ body {
   margin: 0;
   min-height: 100vh;
   background-image:
-    linear-gradient(rgba(18, 18, 18, 0.192), rgba(0, 0, 0, 0.344)),
-    url("../public/home/background/mural-back.webp");
+    linear-gradient(rgba(18, 18, 18, 0.173), rgba(0, 0, 0, 0.529)),
+    url("../public/home/background/mural-white.webp");
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
@@ -92,7 +92,7 @@ html {
 
 @media (max-width: 768px) {
   .logo-home{
-    width: 90%;
+    width: 72%;
     margin-top: 3rem;
   }
 
@@ -248,6 +248,9 @@ html {
 .text {
   font-size: 1.3rem;
   text-align: justify;
+  background-color: #00000098;
+  padding: 1rem;
+  border-radius: 1rem;
 }
 
 .sbr-nos-btn {
@@ -757,10 +760,11 @@ th {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #000000;
+    border-radius: 0.5rem;
+    background-color: #00000047;
     padding: 1rem;
     color: #ffc107;
-    border-bottom: 1px solid #000000;
+    border-bottom: 1px solid #00000000;
     font-weight: bold;
     font-size: 1.1rem;
     position: sticky;
