@@ -15,7 +15,8 @@ const limeLight = Limelight({
 
 const siteMenu = [
   { label: "Sobre Nós", href: "/sobre", icon: "💈" },
-  { label: "administração", href: "/admin", icon: "👨‍💻" },
+  { label: "Administração", href: "/admin", icon: "👨‍💻" },
+  { label: "Agendamento", href: "/agendamento", icon: "📅" },
 ];
 
 export default function HomePage() {
@@ -49,11 +50,6 @@ export default function HomePage() {
             menuItems={siteMenu}
             hideOnDesktop={true}
             subtitle="Menu"
-            footerLink={{
-              label: "Agendar Agora",
-              href: "/agendamento",
-              icon: "🗓️",
-            }}
           />
 
           <ul className={`home-lista-link ${limeLight.className} flex items-center gap-15 justify-center text-white`}>
