@@ -4,7 +4,7 @@ body {
   margin: 0;
   min-height: 100vh;
   background-image:
-    linear-gradient(rgba(18, 18, 18, 0.173), rgba(0, 0, 0, 0.529)),
+    linear-gradient(rgba(18, 18, 18, 0.416), rgba(0, 0, 0, 0.662)),
     url("../public/home/background/mural-white.webp");
   background-position: center;
   background-size: cover;
